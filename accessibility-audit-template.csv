@@ -1,0 +1,6 @@
+issue_id,page_or_component,wcag_reference,evidence,severity,user_impact,recommended_fix,owner,status
+WEB-001,"IRCTC train search page, Alert popup image",1.1.1 Non-text Content,Lighthouse says this image has no alt text,Medium,Screen reader users can't know what the image is,Add alt text to the image,Student,Open
+WEB-002,"IRCTC train search page, orange button",1.4.3 Contrast (Minimum),Lighthouse says the colours have low contrast,Medium,People with weak eyesight can't read the text,Change the colours so the text is easier to read,Student,Open
+WEB-003,"IRCTC train search page, second image",1.1.1 Non-text Content,Lighthouse says this image has no alt text,Medium,Screen reader users can't know what the image is,Add alt text to the image,Student,Open
+WEB-004,"IRCTC train search page, all links and buttons",2.4.7 Focus Visible,Pressed the Tab key through the page and no outline appeared on any item,High,Keyboard users can't tell which item they are on,"Add a visible outline (focus style) to links, buttons and form field",Student,Open
+WEB-005,"IRCTC train search page, whole page structure",1.3.1 Info and Relationships / 2.4.1 Bypass Blocks,"Lighthouse (5:54 PM) flags ""Document does not have a main landmark""",Medium,Screen reader users can't jump to the main content and must go through everything first,Wrap the main content in a <main> element,Student,Open
