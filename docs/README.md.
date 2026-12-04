@@ -1,1 +1,32 @@
-Audit report and screenshots.
+# IRCTC Accessibility Audit and Project Skeleton
+
+An accessibility audit of the IRCTC train search page (irctc.co.in/nget/train-search), plus a starter full-stack project structure.
+
+## Audit summary
+- Tool: Chrome Lighthouse (Accessibility), plus a keyboard-only Tab pass
+- Lighthouse score: 78 (5:54 PM, 4 Dec 2026)
+- 5 issues documented in `docs/accessibility-audit-template.csv`
+- Evidence screenshots in `docs/audit-evidence.pdf`
+
+## Architecture tree
+```
+irctc-accessibility-audit/
+├── client/   (front end: pages and components)
+├── server/   (back end: API and data)
+├── docs/     (audit report and evidence)
+└── tests/    (accessibility and unit tests)
+```
+
+## Boundaries
+- `client/` only shows the interface and calls the server. It holds no business logic.
+- `server/` handles data and API routes. It never renders pages.
+- `tests/` checks both sides, including accessibility checks.
+- `docs/` holds the audit report and evidence.
+
+## Local setup
+1. Clone the repo: `git clone <your-repo-link>`
+2. Open the folder in a code editor.
+3. Client and server code will be added in the next steps.
+
+## First vertical feature slice
+An accessible train search form: labelled fields, a visible keyboard focus outline, sufficient colour contrast, and a `<main>` landmark. This fixes the issues found in the audit.
